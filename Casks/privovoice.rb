@@ -1,6 +1,6 @@
 cask "privovoice" do
-  version "0.6.0"
-  sha256 "002648eea97ea475254e5c4fa865ab167c8dd12359fffad4181b9eb84e77286f"
+  version "0.6.1"
+  sha256 "7e936e625ee4ff8eca1943a908b5c66d464b309380b3dc9244415120be7ce413"
 
   url "https://github.com/AustinJiangH/PrivoVoice/releases/download/v#{version}/PrivoVoice-#{version}.dmg"
   name "PrivoVoice"
